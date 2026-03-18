@@ -1,0 +1,272 @@
+.task-cards-wrap {
+  margin: 12px 0;
+  padding: 16px;
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  border: 1px solid #334155;
+  border-radius: 12px;
+}
+
+.task-cards-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  gap: 8px;
+}
+
+.task-cards-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+.task-cards-add-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #fff;
+  background: #3b82f6;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.task-cards-add-btn:hover {
+  background: #2563eb;
+}
+
+.task-cards-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.task-card {
+  padding: 8px 12px;
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.task-card-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 28px;
+}
+
+.task-card-dot {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+.task-card:hover {
+  border-color: #475569;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.task-card-priority-high {
+  border-left: 3px solid #ef4444;
+}
+
+.task-card-priority-medium {
+  border-left: 3px solid #eab308;
+}
+
+.task-card-priority-low {
+  border-left: 3px solid #22c55e;
+}
+
+.task-card-completed {
+  opacity: 0.8;
+}
+
+.task-card-completed .task-card-title {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.task-card .task-card-title {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #f1f5f9;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.task-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.7rem;
+  color: #64748b;
+  flex-shrink: 0;
+}
+
+.task-card-due {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  color: #94a3b8;
+}
+
+.task-card-status-select {
+  padding: 2px 8px;
+  font-size: 0.7rem;
+  background: #334155;
+  border: 1px solid #475569;
+  border-radius: 4px;
+  color: #cbd5e1;
+  cursor: pointer;
+}
+
+.task-card-status-select:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+.task-card-actions {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.task-card-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  font-size: 0;
+  font-weight: 500;
+  border: 1px solid #475569;
+  border-radius: 6px;
+  background: #1e293b;
+  color: #e2e8f0;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.task-card-btn:hover:not(:disabled) {
+  background: #334155;
+}
+
+.task-card-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.task-card-edit {
+  border-color: #3b82f6;
+  color: #93c5fd;
+}
+
+.task-card-edit:hover:not(:disabled) {
+  background: rgba(59, 130, 246, 0.2);
+}
+
+.task-card-delete {
+  border-color: #dc2626;
+  color: #fca5a5;
+}
+
+.task-card-delete:hover:not(:disabled) {
+  background: rgba(220, 38, 38, 0.2);
+}
+
+.task-card-save {
+  background: #3b82f6;
+  border-color: #3b82f6;
+  color: #fff;
+}
+
+.task-card-save:hover:not(:disabled) {
+  background: #2563eb;
+}
+
+/* Inline edit form */
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.task-form-input {
+  padding: 8px 10px;
+  font-size: 0.9rem;
+  color: #f1f5f9;
+  background: #1e293b;
+  border: 1px solid #475569;
+  border-radius: 6px;
+  outline: none;
+}
+
+.task-form-input:focus {
+  border-color: #3b82f6;
+}
+
+.task-form-textarea {
+  resize: vertical;
+  min-height: 48px;
+}
+
+.task-form-row {
+  display: flex;
+  gap: 8px;
+}
+
+.task-form-select {
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  color: #f1f5f9;
+  background: #1e293b;
+  border: 1px solid #475569;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.task-form-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+/* Modal for add */
+.task-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.task-modal {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.task-modal-title {
+  margin: 0 0 16px;
+  font-size: 1.1rem;
+  color: #f1f5f9;
+}

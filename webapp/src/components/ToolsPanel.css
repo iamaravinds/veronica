@@ -1,0 +1,67 @@
+.tools-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.tools-panel-header h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+.tools-panel-close {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 8px;
+  background: #27272a;
+  color: #a1a1aa;
+  font-size: 1.2rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.tools-panel-close:hover {
+  background: #3f3f46;
+  color: #fff;
+}
+
+.tools-panel-loading {
+  color: #71717a;
+  font-size: 0.9rem;
+}
+
+.tools-panel-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tools-panel-category {
+  margin-bottom: 16px;
+}
+
+.tools-panel-cat-name {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #3b82f6;
+  margin-bottom: 8px;
+}
+
+.tools-panel-tools {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tools-panel-tool {
+  font-size: 0.85rem;
+  color: #a1a1aa;
+  padding: 4px 0;
+  padding-left: 12px;
+  border-left: 2px solid #3f3f46;
+  margin-bottom: 2px;
+}

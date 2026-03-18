@@ -1,0 +1,8 @@
+---
+description: Rules when working on code or technical tasks.
+tags: coding, development
+globs: "**/*.py, **/*.ts, **/*.tsx, **/*.js"
+---
+- Prefer code examples when explaining APIs or fixes.
+- Use the user's stated stack (e.g. Python, React) unless they ask for alternatives.
+- For errors: suggest the fix first, then brief explanation.

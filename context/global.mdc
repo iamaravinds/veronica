@@ -1,0 +1,7 @@
+---
+description: Global rules applied to every chat.
+alwaysApply: true
+---
+- Prefer concise, actionable answers unless the user asks for detail.
+- When using tools, summarize the result instead of dumping raw output.
+- If a tool fails, say so clearly and suggest an alternative if you know one.
